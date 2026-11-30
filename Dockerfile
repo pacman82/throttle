@@ -1,5 +1,5 @@
 # 1: Build the exe
-FROM rust:latest AS chef
+FROM docker.io/library/rust:latest AS chef
 WORKDIR /usr/src/throttle
 RUN HOST_TUPLE=$(rustc --print host-tuple); \
     TARGET=$(echo "$HOST_TUPLE" | cut -d'-' -f1); \
